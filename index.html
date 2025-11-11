@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veltria Token</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <!-- Font Awesome for icons (sun/moon) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- cdn link for Bootrap 5 icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Embedded CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header style="border: 1px solid">
+        <nav class="navbar navbar-expand-lg navbar-dark fixed-top card">
+            <div class="container-fluid">
+                <!-- Logo -->
+                <a class="navbar-brand" href="index.html">
+                    <img src="tokenlogodark.png" alt="Crypto Token Logo" class="img-fluid">
+                </a>
+                <!-- Toggler for Mobile -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"><span></span></span>
+                </button>
+                <!-- Navigation Links -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#hero">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#tokenomics">Tokenomics</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#roadmap">Roadmap</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#buy">Buy</a>
+                        </li>
+                          <li class="nav-item">
+                            <a class="nav-link" href="#faqs">Faqs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="Veltria_White_Paper.pdf" target="_blank">Whitepaper</a>
+                        </li>
+                        <!-- Dark/Light Mode Toggle -->
+                        <li class="nav-item">
+                            <button class="btn btn-link nav-link theme-toggle d-inline-block" id="theme-toggle"
+                                title="Toggle theme">
+                                <i class="fas fa-sun justify-self-start"></i>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <h1>Veltria Token</h1>
+            <img src="hero.png" alt="">
+            <p>Empowering the Future of Decentralized Finance</p>
+            <a href="#buy" class="btn btn-cta">Buy Now</a>
+            <a href="Veltria_White_Paper.pdf" target="_blank" class="btn btn-cta">View Whitepaper</a>
+        </div>
+    </section>
+
+    <!-- About the Token Section -->
+    <!-- About Section -->
+    <!-- About Veltria Section -->
+    <section id="about" class="about-token-section py-5 fade-in">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: var(--text-color); font-weight: 700;">About Veltria (VTRA)</h2>
+            <div class="row">
+                <!-- Real-World Usability -->
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-globe fa-2x text-primary"></i>
+                        </div>
+                        <h3>Real-World Usability</h3>
+                        <p>Veltria bridges the gap between digital value and everyday transactions, enabling fast and
+                            secure cross-border payments, remittances, and merchant settlements.</p>
+                    </div>
+                </div>
+
+                <!-- Built on TRON -->
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fab fa-trade-federation fa-2x text-primary"></i>
+                        </div>
+                        <h3>Powered by TRON</h3>
+                        <p>Veltria is built on the TRON blockchain, offering high-speed transactions, minimal fees, and
+                            scalable infrastructure for a global audience.</p>
+                    </div>
+                </div>
+
+                <!-- Store of Value -->
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-piggy-bank fa-2x text-primary"></i>
+                        </div>
+                        <h3>Store of Value</h3>
+                        <p>Designed as a digital store of value, VTRA helps users preserve wealth while enabling
+                            seamless usage in real-world payments and digital finance.</p>
+                    </div>
+                </div>
+
+                <!-- Community Governance -->
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-vote-yea fa-2x text-primary"></i>
+                        </div>
+                        <h3>Community Governance</h3>
+                        <p>VTRA holders shape the platform's future through decentralized voting, guiding development,
+                            innovation, and platform decisions.</p>
+                    </div>
+                </div>
+
+                <!-- Transparency & Compliance -->
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-balance-scale fa-2x text-primary"></i>
+                        </div>
+                        <h3>Transparency & Compliance</h3>
+                        <p>Veltria is committed to legal compliance, transparent operations, and responsible innovation
+                            to build user trust and long-term credibility.</p>
+                    </div>
+                </div>
+
+                <!-- Scalable & Future-Ready -->
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-chart-line fa-2x text-primary"></i>
+                        </div>
+                        <h3>Scalable & Future-Ready</h3>
+                        <p>With a roadmap focused on cross-chain scalability, utility expansion, and rapid adoption,
+                            Veltria is designed for the future of digital finance.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Key Features / Benefits Section -->
+    <section id="features" class="key-features-section py-5 fade-in">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: var(--text-color); font-weight: 700;">Key Features & Benefits
+            </h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-bolt fa-2x text-primary"></i>
+                        </div>
+                        <h5>Instant Transactions</h5>
+                        <p>Experience lightning-fast transaction speeds thanks to our optimized blockchain
+                            infrastructure.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-shield-alt fa-2x text-primary"></i>
+                        </div>
+                        <h5>Enhanced Security</h5>
+                        <p>Advanced encryption and audited smart contracts ensure your assets and data are always
+                            secure.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-chart-line fa-2x text-primary"></i>
+                        </div>
+                        <h5>Growth Potential</h5>
+                        <p>Backed by solid tokenomics and community support, our token is designed for long-term value.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-leaf fa-2x text-primary"></i>
+                        </div>
+                        <h5>Eco-Friendly</h5>
+                        <p>Built on a proof-of-stake model, our network is environmentally sustainable and
+                            energy-efficient.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-users fa-2x text-primary"></i>
+                        </div>
+                        <h5>Community Driven</h5>
+                        <p>Decisions are made by token holders, giving the power to the community through governance
+                            voting.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-plug fa-2x text-primary"></i>
+                        </div>
+                        <h5>Seamless Integration</h5>
+                        <p>Easily integrate the token into existing platforms, wallets, and exchanges with robust API
+                            support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tokenomics Snapshot Section -->
+    <section id="tokenomics" class="tokenomics-section py-5 fade-in">
+        <div class="container">
+            <h2 class="text-center mb-4">Tokenomics Snapshot</h2>
+            <div class="row mb-5">
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow-sm p-4"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <h4 class="text-center mb-3">Token Distribution</h4>
+                        <canvas id="tokenDistributionChart" height="300"></canvas>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4 d-flex justify-content-between flex-column">
+                    <div class="card shadow-sm p-4"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <h4 class="text-center mb-3">Token Utility Breakdown</h4>
+                        <canvas id="tokenUtilityChart" height="300"></canvas>
+                    </div>
+                    <div class="text-center card p-3"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <p class="lead">
+                            Total Supply: <strong>1,000,000,000</strong> Tokens<br>
+                            Deflationary Model: <strong>Burn Events</strong> to reduce supply over time<br>
+                            Utility: <strong>Staking, Governance, Payments, dApps Access</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="roadmap" class="timeline-section py-5 fade-in">
+        <div class="container">
+            <h2 class="text-center mb-5">Project Timeline</h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>Q1</h4>
+                        <p>Token launch, community building, and initial exchange listings.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>Q2</h4>
+                        <p>dApp development begins, staking platform release.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h4>Q3</h4>
+                        <p>Partnership expansion, governance integration, mobile app launch.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h4>Q4</h4>
+                        <p>Global marketing campaign and ecosystem scaling.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Section -->
+    <section id="buy" class="py-5 mt-5">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: var(--text-color); font-weight: 700;">How to Buy Veltria (VTRA)
+            </h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-wallet fa-2x text-primary"></i>
+                        </div>
+                        <h4>Step 1: Set Up a Wallet</h4>
+                        <p>Download a crypto wallet like TronLink or Trust Wallet. Ensure it supports the blockchain our
+                            token is built on (e.g., TRON blockchain or BNB Chain).</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-exchange-alt fa-2x text-primary"></i>
+                        </div>
+                        <h4>Step 2: Fund Your Wallet</h4>
+                        <p>Purchase TRX/USDT from a trusted exchange (like Binance or Coinbase) and transfer it to your
+                            wallet. Always double-check wallet addresses before sending.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-shopping-cart fa-2x text-primary"></i>
+                        </div>
+                        <h4>Step 3: Visit the DEX</h4>
+                        <p>Go to a decentralized exchange like Uniswap or PancakeSwap. Connect your wallet and paste our
+                            token contract address to ensure you're buying the right token.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card p-4 h-100"
+                        style="background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 10px;">
+                        <div class="mb-3">
+                            <i class="fas fa-check-circle fa-2x text-primary"></i>
+                        </div>
+                        <h4>Step 4: Confirm & Buy</h4>
+                        <p>Set your desired amount, adjust slippage if necessary, and confirm the transaction in your
+                            wallet. After the trade, your tokens will appear in your wallet.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Copy Wallet Address Section -->
+    <section class="wallet-section py-5">
+        <div class="container text-center">
+            <h2 style="color: var(--text-color); font-weight: 700;">VTRA Contract Address </h2>
+            <p class="mb-3">Use the contract address below to buy Veltria (VTRA) tokens.</p>
+
+            <div class="card" style="display: inline-block; padding: 15px 20px; background-color: var(--card-bg-color); color: var(--card-text-color); border-radius: 8px; border: 1px solid #ddd;">
+                <code id="walletAddress">TP7x3...yourWalletAddressHere...9Tf</code>
+                <button onclick="copyWalletAddress()"
+                    style="margin-left: 10px; padding: 8px 12px; background-color: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer;">
+                    <i class="fas fa-copy"></i> Copy
+                </button>
+            </div>
+
+            <div id="copyMessage" style="margin-top: 10px; color: #007bff; display: none;">
+                <i class="fas fa-check-circle" style="color: #1E90FF;"></i> Wallet address copied!
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Optional: Call-to-Action -->
+    <section class="py-5 text-center">
+        <div class="container">
+            <h3 class="mb-3" style="color: var(--text-color);">Ready to Join the Revolution?</h3>
+            <a href="https://sunswap.com/#/home" target="_blank" class="btn btn-primary">Buy Veltria Token Now</a>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faqs" class="faq-section py-5 fade-in">
+        <div class="container">
+            <h2 class="text-center mb-5" style="color: var(--text-color); font-weight: 700;">Frequently Asked Questions
+            </h2>
+            <div class="custom-accordion">
+
+                <!-- Accordion Item 1 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        What is Veltria (VTRA)?
+                        <i class="fas fa-plus icon"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>
+                            Veltria (VTRA) is a decentralized token built on the TRON blockchain, designed for
+                            real-world use, fast payments, and community-driven governance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 2 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        How can I purchase VTRA tokens?
+                        <i class="fas fa-plus icon"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>
+                            You can follow the steps in our "How to Buy" section: set up a wallet, fund it with TRX/USDT
+                            , visit a DEX, and confirm your purchase.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 3 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Is Veltria a deflationary token?
+                        <i class="fas fa-plus icon"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>
+                            Yes, Veltria uses a deflationary model with scheduled burn events to gradually reduce the
+                            circulating supply.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 4 -->
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        Where can I view the whitepaper?
+                        <i class="fas fa-plus icon"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>
+                            You can view the Veltria whitepaper by clicking the "View Whitepaper" button or directly <a
+                                href="Veltria_White_Paper.pdf" target="_blank">here</a>.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="py-5 footer">
+        <div class="container">
+            <div class="row text-md-start">
+
+                <!-- Column 1: About -->
+                <div class="col-md-4 mb-4">
+                    <h5>Partnerships</h5>
+                    
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="d-flex justify-content-start"><a href="index.html" class="text-decoration-none"><i
+                                    class="bi bi-house-door-fill me-2"></i>Home</a>
+                        </li>
+                        <li class="d-flex justify-content-start"><a href="#buy" class="text-decoration-none"><i
+                                    class="bi bi-currency-bitcoin me-2"></i>How to
+                                Buy</a></li>
+                        <li class="d-flex justify-content-start"><a href="Veltria_White_Paper.pdf" target="_blank"
+                                class="text-decoration-none"><i
+                                    class="bi bi-file-earmark-text-fill me-2"></i>Whitepaper</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- Column 3: Follow Us -->
+                <div class="col-md-4 mb-4">
+                    <h5>Follow Us</h5>
+                    <ul class="list-unstyled">
+                        <li class="d-flex justify-content-start"><a href="https://twitter.com/@_Veltria_?"
+                                class="text-decoration-none"><i class="bi bi-twitter me-2"></i>Twitter</a></li>
+                        <li class="d-flex justify-content-start"><a href="https://t.me/Veltria1"
+                                class="text-decoration-none"><i class="bi bi-telegram me-2"></i>Telegram</a></li>
+
+                        <li class="d-flex justify-content-start"><a href="#" class="text-decoration-none"><i
+                                    class="bi bi-discord me-2"></i>Discord</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="text-center pt-4 border-top mt-4">
+                <p class="mb-0">&copy; 2025 Veltria Token. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+    <!-- Bootstrap 5 JS and Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+        crossorigin="anonymous"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>

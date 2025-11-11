@@ -1,0 +1,382 @@
+/* Default dark mode styles */
+[data-theme="dark"] {
+    --body-bg-color: #212529;
+    /* Bootstrap dark background */
+    --navbar-bg-color: #1a1d21;
+    /* Slightly darker than body for contrast */
+    --text-color: #ffffff;
+    --nav-link-color: #ffffff;
+    --nav-link-hover-color: #cccccc;
+    --toggler-icon-color: #ffffff;
+    /* White hamburger icon for dark mode */
+    --card-bg-color: #2c3034;
+    /* Darker card background for contrast */
+    --card-text-color: #e9ecef;
+    --hero-bg-color: #2c3034;
+    /* Dark hero background */
+    --hero-text-color: #ffffff;
+    --cta-bg-color: #0d6efd;
+    /* Bootstrap primary blue */
+    --cta-text-color: #ffffff;
+}
+
+/* Light mode styles */
+[data-theme="light"] {
+    --body-bg-color: #fff;
+    /* Light background */
+    --navbar-bg-color: #f8f9fa;
+    /* Slightly off-white for contrast */
+    --text-color: #212529;
+    --nav-link-color: #212529;
+    --nav-link-hover-color: #0d6efd;
+    /* Bootstrap primary blue */
+    --toggler-icon-color: #212529;
+    /* Dark hamburger icon for light mode */
+    --card-bg-color: #f8f9fa;
+    /* Light card background */
+    --card-text-color: #212529;
+    --hero-bg-color: #f8f9fa;
+    /* Light hero background */
+    --hero-text-color: #212529;
+    --cta-bg-color: #0d6efd;
+    --cta-text-color: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 2s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.navbar {
+    background-color: var(--navbar-bg-color);
+    z-index: 1000;
+    /* Ensure navbar stays above other content */
+}
+
+.navbar-brand img {
+    height: 80px;
+    width: 80px;
+}
+
+body {
+    padding-top: 90px;
+    /* Increased to account for navbar height (80px logo + padding) */
+    background-color: var(--body-bg-color);
+    color: var(--text-color);
+}
+
+.nav-link {
+    color: var(--nav-link-color) !important;
+}
+
+.nav-link:hover {
+    border-bottom: 1px solid var(--nav-link-hover-color) !important;
+}
+
+.theme-toggle {
+    color: var(--nav-link-color);
+    text-decoration: none;
+    margin-left: 20px;
+    /* Spacing from other links */
+}
+
+.theme-toggle:hover {
+    color: var(--nav-link-hover-color);
+}
+
+/* Ensure active nav link stands out */
+.nav-link.active {
+    font-weight: bold;
+}
+
+/* Custom hamburger icon styling */
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler-icon {
+    background-image: none;
+    /* Remove Bootstrap's default icon */
+    width: 30px;
+    height: 30px;
+    position: relative;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after,
+.navbar-toggler-icon span {
+    content: '';
+    position: absolute;
+    left: 0;
+    height: 3px;
+    width: 100%;
+    background-color: var(--toggler-icon-color);
+    transition: background-color 0.3s ease;
+}
+
+.navbar-toggler-icon::before {
+    top: 6px;
+}
+
+.navbar-toggler-icon span {
+    top: 14px;
+}
+
+.navbar-toggler-icon::after {
+    top: 22px;
+}
+
+
+
+/* Hero Section */
+.hero-section {
+    padding: 80px 0;
+    background-color: var(--hero-bg-color);
+    color: var(--hero-text-color);
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.hero-section .btn-cta {
+    background-color: var(--cta-bg-color);
+    color: var(--cta-text-color);
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    transition: opacity 0.3s ease;
+}
+
+.hero-section .btn-cta:hover {
+    opacity: 0.9;
+}
+
+/* About the Token Section */
+.about-token-section {
+    padding: 60px 0;
+}
+
+.about-token-section .card {
+    background-color: var(--card-bg-color);
+    color: var(--card-text-color);
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+    min-height: 300px;
+}
+
+.about-token-section h2 {
+    color: var(--text-color);
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.about-token-section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.timeline-section {
+    background-color: var(--body-bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.timeline {
+    position: relative;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 100%;
+    background: var(--cta-bg-color);
+}
+
+.timeline-item {
+    position: relative;
+    width: 50%;
+    padding: 20px 40px;
+}
+
+.timeline-item.left {
+    left: 0;
+    text-align: right;
+}
+
+.timeline-item.right {
+    left: 50%;
+    text-align: left;
+}
+
+.timeline-content {
+    background-color: var(--card-bg-color);
+    color: var(--card-text-color);
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border: 1px solid;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    top: 30px;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: var(--cta-bg-color);
+    border: 3px solid var(--body-bg-color);
+    z-index: 1;
+}
+
+.timeline-item.left::before {
+    right: -8px;
+}
+
+.timeline-item.right::before {
+    left: -8px;
+}
+
+
+.custom-accordion .accordion-item {
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background-color: var(--card-bg-color);
+    color: var(--card-text-color);
+    overflow: hidden;
+    border: 1px solid;
+}
+
+.accordion-header {
+    width: 100%;
+    text-align: left;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: inherit;
+}
+
+.accordion-header .icon {
+    transition: transform 0.3s ease;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 1.5rem;
+    background-color: var(--card-bg-color);
+    color: var(--card-text-color);
+    transition: max-height 0.4s ease, padding 0.4s ease;
+}
+
+.accordion-content p {
+    margin: 1rem 0;
+}
+.accordion-item.active .accordion-content {
+    padding: 1rem 1.5rem;
+    max-height: 500px;
+}
+.accordion-item.active .icon {
+    transform: rotate(180deg);
+}
+.accordion-item.active .icon::before {
+    content: "\f068"; /* fa-minus */
+}
+.icon::before {
+    content: "\f067"; /* fa-plus */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
+
+
+
+.footer {
+    background-color: var(--navbar-bg-color);
+
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .timeline::before {
+        left: 8px;
+    }
+
+    .timeline-item {
+        width: 100%;
+        padding-left: 40px;
+        padding-right: 20px;
+    }
+
+    .timeline-item.left,
+    .timeline-item.right {
+        left: 0;
+        text-align: left;
+    }
+
+    .timeline-item::before {
+        left: 0;
+    }
+}
+
+
+
+
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+    .theme-toggle {
+        margin-left: 0;
+        margin-top: 10px;
+        /* Space above toggle in mobile menu */
+        text-align: center;
+    }
+
+    .hero-section {
+        padding: 40px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1.2rem;
+    }
+
+    .about-token-section {
+        padding: 30px 0;
+    }
+}
